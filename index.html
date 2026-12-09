@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wieso kein Flex Q?</title>
+<meta name="claude:search" content="Eine Spaß-Seite unter Freunden, die erklärt, warum Emre nicht Flex Queue mit den Jungs spielt. Fünf nummerierte Gründe im Stil eines Gaming-Killfeeds, darunter ein rot-schwarzes Bild mit PENTAKILL-Schriftzug und Sprüchen daneben. Dunkles Rot-Schwarz-Gold-Design wie ein Spiel-Ladescreen.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: großspurig, Gamer-Trashtalk, Ladescreen-Pathos
+   IDEA: ein Match-Report / Killfeed nach einem verlorenen Game
+   PICTURE: das rote Bild groß mit PENTAKILL-Schriftzug daneben
+   COLOUR/TYPE: Schwarz, Blutrot, Gold-Akzent; Anton + Barlow
+   LAYOUT: eine Spalte, Titel, Gründe als Feed, Bild-Band unten */
+:root{color-scheme:dark;--bg:#0a0606;--ink:#f4ece6;--mute:#a8948c;--red:#e3170a;--gold:#f2c14e;--line:#2c1714}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:Anton,Impact,sans-serif;font-weight:400;margin:0;line-height:1.02;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{padding:clamp(36px,7vw,80px) max(5vw,16px) 24px;background:radial-gradient(120% 90% at 50% 0%,#3a0a06 0%,var(--bg) 70%);text-align:center}
+.tag{display:inline-block;font-weight:700;font-size:13px;color:var(--gold);border:1px solid var(--gold);border-radius:4px;padding:3px 10px;margin-bottom:18px}
+.hero h1{font-size:clamp(40px,10vw,76px);max-width:14ch;margin:0 auto}
+.hero h1 b{font-weight:400;color:var(--red)}
+.hero p{color:var(--mute);margin:16px auto 0;max-width:32em}
+</style>
+<header class="hero">
+  <span class="tag">Offizielles Statement</span>
+  <h1>Wieso spielt <b>Emre</b> nicht Flex Q mit den Jungs?</h1>
+  <p>Die Gründe sind bekannt. Hier nochmal für alle zum Mitschreiben.</p>
+</header>
+
+<style>
+.feed{max-width:760px;margin:0 auto;padding:16px max(5vw,16px) 48px;list-style:none;display:grid;gap:12px}
+.feed li{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:16px;background:linear-gradient(90deg,#1c0b09,#120807);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:8px;padding:16px 18px;opacity:0;transform:translateX(-24px);animation:in .5s ease-out forwards}
+.feed li:nth-child(1){animation-delay:.1s}.feed li:nth-child(2){animation-delay:.25s}.feed li:nth-child(3){animation-delay:.4s}.feed li:nth-child(4){animation-delay:.55s}.feed li:nth-child(5){animation-delay:.7s}
+.feed .n{font-family:Anton,Impact,sans-serif;font-size:44px;line-height:1;color:var(--red);text-align:center}
+.feed h2{font-size:clamp(20px,4.6vw,26px);letter-spacing:.01em}
+.feed p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.feed li.gold{border-left-color:var(--gold)}.feed li.gold .n{color:var(--gold)}
+@keyframes in{to{opacity:1;transform:none}}
+@media(max-width:480px){.feed li{grid-template-columns:44px minmax(0,1fr);gap:12px;padding:14px}.feed .n{font-size:34px}}
+</style>
+<ol class="feed">
+  <li><span class="n">1</span><div><h2>Serge spielt Tristana mid und intet das Game.</h2><p>0/10 nach 15 Minuten. Jedes Mal.</p></div></li>
+  <li><span class="n">2</span><div><h2>Hakan smitet als Kha’Zix den Cannon von Emres Lane.</h2><p>Der Jungle braucht ja auch Gold. Angeblich.</p></div></li>
+  <li class="gold"><span class="n">3</span><div><h2>Keiner spielt um Emre, und Emre ist der beste ADC weltweit.</h2><p>Das ist keine Meinung, das ist Statistik.</p></div></li>
+  <li><span class="n">4</span><div><h2>Murat hat zwei linke Hände, und dann muss Emre sich mehr anstrengen.</h2><p>Carry-Aufwand: unmenschlich.</p></div></li>
+  <li><span class="n">5</span><div><h2>Wenn Emre top kommt, ragequittet er.</h2><p>Alt+F4 ist auch eine Strategie.</p></div></li>
+</ol>
+
+<style>
+.band{border-top:1px solid var(--line);background:#050303;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+.duo{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.pic{position:relative;border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px #4a0d08,0 30px 80px -20px rgba(227,23,10,.55)}
+.pic img{display:block;width:100%;aspect-ratio:1;object-fit:cover;animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{50%{filter:brightness(1.15) saturate(1.2)}}
+.words .boom{font-size:clamp(26px,5vw,40px);color:var(--ink)}
+.words .penta{font-size:clamp(56px,12vw,104px);color:var(--red);text-shadow:0 0 30px rgba(227,23,10,.6);animation:flash 1.6s ease-in-out infinite;display:block}
+@keyframes flash{50%{text-shadow:0 0 60px rgba(227,23,10,.95),0 0 4px #fff}}
+.quotes{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.quotes li{font-family:Anton,Impact,sans-serif;font-size:clamp(20px,3.6vw,28px);line-height:1.15;color:var(--gold)}
+.quotes li:nth-child(even){color:var(--ink)}
+@media(max-width:600px){.duo{grid-template-columns:1fr}.words{text-align:center}}
+</style>
+<section class="band">
+  <div class="duo">
+    <figure class="pic" style="margin:0"><img src="hades.jpg" alt="Rot-schwarzes Bild eines grinsenden Gesichts"></figure>
+    <div class="words">
+      <span class="big boom">BOOM.</span>
+      <span class="big penta">PENTA.</span>
+      <ul class="quotes">
+        <li>Hades is too good.</li>
+        <li>1 vs 5? Kein Problem.</li>
+        <li>Team diff, nicht Emre diff.</li>
+        <li>Solo Q &gt; Flex Q.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{text-align:center;padding:22px 16px 36px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+</style>
+<footer class="foot">Beschwerden bitte an Serge, Hakan oder Murat. Emre ist beschäftigt.</footer>
+</body>
+</html>
